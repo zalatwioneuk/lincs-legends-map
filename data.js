@@ -66,5 +66,29 @@ window.LINCS_LEGENDS = [
       "At Crowland, the hermit Guthlac said demons dragged him through the fens around his cell. Today the ruined abbey stands on the spot. (Legend, from the 8th-century Life of St Guthlac.)",
     videoUrl: "https://www.facebook.com/reel/2189323121619996",
     featured: false
+  },
+  {
+    id: "gainsborough-old-hall",
+    name: "Gainsborough Old Hall",
+    subtitle: "The Grey Lady",
+    nearestTown: "Gainsborough",
+    lat: 53.40064,
+    lng: -0.77854,
+    description:
+      "A ghostly grey lady is said to walk the medieval hall. (Legend.)",
+    videoUrl: "https://www.facebook.com/reel/1200168609116640",
+    featured: false
+  },
+  {
+    id: "lincoln-castle",
+    name: "Lincoln Castle",
+    subtitle: "The Victorian prison",
+    nearestTown: "Lincoln",
+    lat: 53.23498,
+    lng: -0.5411,
+    description:
+      "Eerie tales from the Victorian prison inside Lincoln Castle. (History and legend.)",
+    videoUrl: "https://www.facebook.com/reel/1705406797929406",
+    featured: false
   }
 ];
